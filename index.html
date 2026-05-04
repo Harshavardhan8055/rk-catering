@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>RK Catering Raichur</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="overlay">
+    <h1>RK Catering Raichur</h1>
+    <p>Luxury Wedding Catering Experience</p>
+    <a class="btn" href="https://wa.me/91XXXXXXXXXX">Book Now</a>
+  </div>
+</header>
+
+<section class="reveal">
+  <h2>About Us</h2>
+  <div class="glass">
+    <p>We create unforgettable wedding feasts with authentic taste, premium presentation, and exceptional service.</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card glass">South Indian Wedding Meals</div>
+    <div class="card glass">North Indian Buffet</div>
+    <div class="card glass">Live Counters</div>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>Gallery</h2>
+  <div class="slider">
+    <img class="slide active" src="https://images.unsplash.com/photo-1604908176997-43152baf3f73">
+    <img class="slide" src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+    <img class="slide" src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc">
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>Contact</h2>
+  <div class="glass">
+    <p>📞 +91 XXXXX XXXXX</p>
+    <p>📍 Raichur, Karnataka</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 RK Catering Raichur</p>
+</footer>
+
+<script>
+// SLIDER
+let slides = document.querySelectorAll(".slide");
+let index = 0;
+setInterval(() => {
+  slides[index].classList.remove("active");
+  index = (index + 1) % slides.length;
+  slides[index].classList.add("active");
+}, 3000);
+
+// SCROLL ANIMATION
+let reveals = document.querySelectorAll(".reveal");
+
+window.addEventListener("scroll", () => {
+  reveals.forEach(el => {
+    let top = el.getBoundingClientRect().top;
+    if (top < window.innerHeight - 100) {
+      el.classList.add("active");
+    }
+  });
+});
+</script>
+
+</body>
+</html>
